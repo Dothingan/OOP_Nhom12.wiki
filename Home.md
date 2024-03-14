@@ -3,6 +3,7 @@ Welcome to the OOP_Nhom12 wiki!
 Thanh vien:
 
 1. Do Thi Ngan.
+``
 ID: 22010105@st.phenikaa-uni.edu.vn
 Chu ky: Ngan.
 
@@ -38,5 +39,7 @@ Yêu cầu:
 ![image](https://github.com/Dothingan/OOP_Nhom12/assets/121930750/b6fd56b1-643d-4148-bc52-0d69657d078d)
 
 ## **1.2 UML Sequence Diagram**
+![image](https://github.com/Dothingan/OOP_Nhom12/assets/121930750/10f5ab9b-5fb2-4a64-96fe-97f13e1f3607)
+
 
 
